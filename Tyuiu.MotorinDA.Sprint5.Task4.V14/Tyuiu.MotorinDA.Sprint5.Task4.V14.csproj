@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Tyuiu.MotorinDA.Sprint5.Task4.V14.Lib\Tyuiu.MotorinDA.Sprint5.Task4.V14.Lib.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="InPutDataFileTask4V14.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
