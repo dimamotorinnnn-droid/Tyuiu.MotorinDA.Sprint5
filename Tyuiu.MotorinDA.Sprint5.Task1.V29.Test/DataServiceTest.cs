@@ -11,7 +11,7 @@ namespace Tyuiu.MotorinDA.Sprint5.Task1.V29.Test
         public void SaveToFileTextData_WritesAllRoundedValues()
         {
             DataService ds = new DataService();
-            double[] expected = { -12.18, 16.03, 18.87, 4.96, -9.99, -2.00, 2.16, -7.54, -22.76, -20.45, 7.77 };
+            double[] expected = { -12.18, 16.03, 18.87, 4.96, -9.99, -2, 2.16, -7.54, -22.76, -20.45, 7.77 };
 
             string path = ds.SaveToFileTextData(-5, 5);
             string[] lines = File.ReadAllLines(path);
@@ -20,7 +20,7 @@ namespace Tyuiu.MotorinDA.Sprint5.Task1.V29.Test
             Assert.AreEqual(expected.Length, lines.Length);
             for (int i = 0; i < expected.Length; i++)
             {
-                Assert.AreEqual(expected[i].ToString("F2"), lines[i]);
+                Assert.AreEqual(expected[i].ToString(), lines[i]);
             }
         }
     }

@@ -20,7 +20,7 @@ namespace Tyuiu.MotorinDA.Sprint5.Task1.V29.Lib
                     result = Math.Sin(x) / denominator + Math.Cos(x) * 7 * x - 2;
                 }
 
-                lines.Add(Math.Round(result, 2).ToString("F2"));
+                lines.Add(Math.Round(result, 2).ToString());
             }
 
             File.WriteAllLines(path, lines);
