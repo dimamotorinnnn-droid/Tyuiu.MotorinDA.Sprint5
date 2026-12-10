@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
+    <PackageReference Include="MSTest" Version="3.6.4" />
+    <ProjectReference Include="..\Tyuiu.MotorinDA.Sprint5.Task6.V29.Lib\Tyuiu.MotorinDA.Sprint5.Task6.V29.Lib.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\Tyuiu.MotorinDA.Sprint5.Task6.V29\InPutDataFileTask6V29.txt" Link="InPutDataFileTask6V29.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
