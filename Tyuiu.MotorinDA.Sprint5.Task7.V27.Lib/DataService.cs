@@ -9,7 +9,7 @@ namespace Tyuiu.MotorinDA.Sprint5.Task7.V27.Lib
         public string LoadDataAndSave(string path)
         {
             string text = File.ReadAllText(path);
-            string result = Regex.Replace(text, " {2,}", " ");
+            string result = Regex.Replace(text, " {2,}", string.Empty);
             string outputPath = Path.Combine(Path.GetTempPath(), "OutPutDataFileTask7V27.txt");
             File.WriteAllText(outputPath, result);
             return outputPath;

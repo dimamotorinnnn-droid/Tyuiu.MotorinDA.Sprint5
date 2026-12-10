@@ -17,7 +17,7 @@ namespace Tyuiu.MotorinDA.Sprint5.Task7.V27.Test
             string outputPath = ds.LoadDataAndSave(path);
 
             Assert.AreEqual(Path.Combine(Path.GetTempPath(), "OutPutDataFileTask7V27.txt"), outputPath);
-            Assert.AreEqual("Это строка с пробелами", File.ReadAllText(outputPath));
+            Assert.AreEqual("Этострокаспробелами", File.ReadAllText(outputPath));
         }
 
         [TestMethod]
@@ -31,7 +31,7 @@ namespace Tyuiu.MotorinDA.Sprint5.Task7.V27.Test
 
                 string outputPath = ds.LoadDataAndSave(path);
 
-                Assert.AreEqual("Один пробел здесь\r\nНовая\tстрока", File.ReadAllText(outputPath));
+                Assert.AreEqual("Один пробелздесь\r\nНовая\tстрока", File.ReadAllText(outputPath));
             }
             finally
             {
